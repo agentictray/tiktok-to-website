@@ -1,0 +1,4 @@
+interface:
+  display_name: "tiktok-to-website"
+  short_description: "Turn your TikToks into pages ChatGPT can read"
+  default_prompt: "Run tiktok-to-website on my-videos"

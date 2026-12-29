@@ -1,0 +1,18 @@
+{
+  "name": "tiktok-to-website",
+  "version": "1.0.1",
+  "description": "Turns the TikToks you already made into pages for your website, so ChatGPT can read them. One page for each question you answered on camera, plus the text for YouTube and LinkedIn.",
+  "author": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "homepage": "https://github.com/agentictray/tiktok-to-website",
+  "license": "MIT",
+  "keywords": [
+    "tiktok",
+    "ai-search",
+    "video",
+    "transcription",
+    "content"
+  ]
+}

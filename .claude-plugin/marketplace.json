@@ -1,0 +1,14 @@
+{
+  "name": "tiktok-to-website",
+  "owner": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "plugins": [
+    {
+      "name": "tiktok-to-website",
+      "source": "./",
+      "description": "Turns the TikToks you already made into pages for your website, so ChatGPT can read them."
+    }
+  ]
+}

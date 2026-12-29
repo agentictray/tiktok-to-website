@@ -1,0 +1,172 @@
+{
+ "business": {
+  "name": "Cedar & Stone",
+  "url": "https://cedarandstone.example",
+  "pages_at": "https://cedarandstone.example/answers",
+  "what": "Kitchens and decks in Austin, Texas."
+ },
+ "answers": [
+  {
+   "slug": "kitchen-remodel-cost-austin",
+   "question": "How much does a kitchen remodel cost in Austin?",
+   "answer": "A small kitchen remodel in Austin starts at $18,000 with Cedar & Stone, and a big one is $32,000. That covers cabinets, counters and labor. It doesn't include appliances. It takes about 6 weeks from the day the first cabinet comes out. The two things that move the price most are the sink and the counters.",
+   "videos": [
+    "kitchen-cost",
+    "small-kitchen-tour",
+    "why-quotes-differ"
+   ],
+   "table": {
+    "head": [
+     "What",
+     "Price"
+    ],
+    "rows": [
+     [
+      "Small kitchen",
+      "From $18,000"
+     ],
+     [
+      "Small kitchen with quartz counters, East Austin",
+      "$21,000"
+     ],
+     [
+      "Big kitchen",
+      "$32,000"
+     ],
+     [
+      "Moving the sink to another wall",
+      "$2,500"
+     ],
+     [
+      "Quartz counters, installed",
+      "About $70 a square foot"
+     ]
+    ]
+   },
+   "sections": [
+    {
+     "q": "Why is one quote $10,000 higher than another?",
+     "text": "Usually it's the sink. If it moves to another wall, the plumbing moves too, and that's $2,500 by itself. Then look at the counters. Ask every contractor if they're in the quote."
+    },
+    {
+     "q": "How do I get it done faster?",
+     "text": "Pick everything before day one, tile included. One small kitchen in East Austin took 5 weeks because the owners did."
+    }
+   ],
+   "ask_owner": [
+    "What does the $32,000 kitchen include that the small one doesn't?"
+   ],
+   "youtube": {
+    "title": "How much does a kitchen remodel cost in Austin? Real prices",
+    "first": "A small kitchen starts at $18,000, a big one is $32,000. Cabinets, counters and labor. No appliances. About 6 weeks."
+   },
+   "caption": "How much does a kitchen remodel cost in Austin?\nSmall from $18,000, big $32,000, about 6 weeks. Appliances not included.\n#kitchenremodel #austin",
+   "post": "A small kitchen in Austin starts at $18,000. A big one is $32,000.\n\nThat's cabinets, counters and labor, in about 6 weeks. Appliances are extra.\n\nGot a quote that's $10,000 higher? Look at the sink. Moving it to another wall costs $2,500 by itself.\n\nThen ask if the counters are in the price."
+  },
+  {
+   "slug": "kitchen-permit-austin",
+   "question": "Do I need a permit to remodel my kitchen in Austin?",
+   "answer": "You need a permit to remodel a kitchen in Austin if you move plumbing, electrical or a wall. If you only change cabinets and counters, Cedar & Stone normally doesn't pull one. When a job needs one, they file it for you and plan 2 weeks for it.",
+   "videos": [
+    "permit"
+   ],
+   "sections": [
+    {
+     "q": "What if a contractor says to skip the permit?",
+     "text": "Find another contractor."
+    }
+   ],
+   "ask_owner": [
+    "Is the permit fee in your price?"
+   ],
+   "youtube": {
+    "title": "Do you need a permit to remodel a kitchen in Austin?",
+    "first": "Yes if you move plumbing, electrical or a wall. Usually no for cabinets and counters. We plan 2 weeks for it."
+   },
+   "caption": "Do you need a permit to redo your kitchen in Austin?\nYes if you move plumbing, electrical or a wall. We plan 2 weeks for it.\n#kitchenremodel #austin",
+   "post": "Do you need a permit to redo your kitchen in Austin?\n\nMoving plumbing, electrical or a wall: yes.\nOnly cabinets and counters: we normally don't pull one.\n\nWe plan 2 weeks for it. If a contractor tells you to skip it, find another contractor."
+  },
+  {
+   "slug": "cedar-or-composite-deck-texas",
+   "question": "Is cedar or composite better for a deck in Texas?",
+   "answer": "In Texas sun, composite is better if you hate maintenance. Cedar looks better on day one, but you have to seal it every 2 years. If you love the look and don't mind the work, Cedar & Stone would tell you to get cedar.",
+   "videos": [
+    "deck-wood"
+   ],
+   "youtube": {
+    "title": "Cedar or composite deck in Texas?",
+    "first": "Composite if you hate maintenance. Cedar if you love the look and will seal it every 2 years."
+   },
+   "caption": "Cedar or composite for a deck in Texas?\nComposite if you hate maintenance. Cedar needs sealing every 2 years.\n#deck #texas",
+   "post": "Cedar or composite for a deck in Texas?\n\nHate maintenance? Composite.\nLove the look? Cedar, and seal it every 2 years."
+  }
+ ],
+ "owner_facts": [
+  "Small kitchens start at $18,000. The one at $21,000 had quartz counters."
+ ],
+ "disagree": [
+  {
+   "fact": "Price of a small kitchen",
+   "says": [
+    {
+     "value": "$18,000",
+     "video": "kitchen-cost"
+    },
+    {
+     "value": "$21,000",
+     "video": "small-kitchen-tour"
+    }
+   ],
+   "use": "From $18,000. The $21,000 one had quartz counters"
+  }
+ ],
+ "film_next": [
+  {
+   "question": "What does a new deck cost in Austin?",
+   "why": "Your deck video compares the wood and never says a price"
+  }
+ ],
+ "skipped": [
+  {
+   "video": "crew-dance",
+   "why": "Nobody speaks in it"
+  }
+ ],
+ "corrected": [
+  {
+   "video": "why-quotes-differ",
+   "heard": "It's the same",
+   "fixed": "It's the sink"
+  },
+  {
+   "video": "why-quotes-differ",
+   "heard": "where it is in your kitchen gets",
+   "fixed": "where it is and your kitchen gets"
+  },
+  {
+   "video": "why-quotes-differ",
+   "heard": "Court is about $70",
+   "fixed": "Quartz is about $70"
+  },
+  {
+   "video": "permit",
+   "heard": "a permit to read your kitchen",
+   "fixed": "a permit to redo your kitchen"
+  },
+  {
+   "video": "permit",
+   "heard": "we normally don't poll one",
+   "fixed": "we normally don't pull one"
+  },
+  {
+   "video": "small-kitchen-tour",
+   "heard": "New cabinet",
+   "fixed": "New cabinets"
+  },
+  {
+   "video": "deck-wood",
+   "heard": "In Texas, some I tell people",
+   "fixed": "In Texas sun I tell people"
+  }
+ ]
+}

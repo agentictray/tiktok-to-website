@@ -1,0 +1,5 @@
+tiktok-to-website/
+!skills/tiktok-to-website/
+!examples/**/tiktok-to-website/
+__pycache__/
+.DS_Store

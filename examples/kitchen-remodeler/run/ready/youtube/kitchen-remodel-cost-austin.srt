@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:04,000
+Everybody asks me what a kitchen costs in Austin, and nobody gives you a number.
+
+2
+00:00:04,000 --> 00:00:05,000
+So here's mine.
+
+3
+00:00:05,000 --> 00:00:07,000
+A small kitchen is $18,000.
+
+4
+00:00:07,000 --> 00:00:09,000
+A big one is $32,000.
+
+5
+00:00:09,000 --> 00:00:11,000
+That's cabinets, counters, and labor.
+
+6
+00:00:11,000 --> 00:00:13,000
+It does not include appliances.
+
+7
+00:00:13,000 --> 00:00:17,000
+And it takes about six weeks from the day we take out the first cabinet.

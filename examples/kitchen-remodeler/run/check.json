@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-28",
+ "site": null,
+ "places": [
+  {
+   "place": "TikTok",
+   "address": "https://www.tiktok.com",
+   "readers": {
+    "Google": "yes",
+    "ChatGPT": "no",
+    "Claude": "no",
+    "Perplexity": "no"
+   }
+  },
+  {
+   "place": "YouTube",
+   "address": "https://www.youtube.com",
+   "readers": {
+    "Google": "yes",
+    "ChatGPT": "yes",
+    "Claude": "yes",
+    "Perplexity": "yes"
+   }
+  },
+  {
+   "place": "Instagram",
+   "address": "https://www.instagram.com",
+   "readers": {
+    "Google": "yes",
+    "ChatGPT": "no",
+    "Claude": "no",
+    "Perplexity": "no"
+   }
+  },
+  {
+   "place": "LinkedIn",
+   "address": "https://www.linkedin.com",
+   "readers": {
+    "Google": "yes",
+    "ChatGPT": "partly",
+    "Claude": "partly",
+    "Perplexity": "no"
+   }
+  }
+ ]
+}
